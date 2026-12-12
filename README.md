@@ -62,9 +62,9 @@ The application creates `subjects.csv` and `tasks.csv` in the project folder to 
 
 | Role | Name | Roll Number |
 |---|---|---|
-| Team Leader | Animesh | — |
+| Team Leader | Animesh | S26CSEU1079 |
 | Team Member | Yuvan Singh Yadav | S26CSEU1081 |
-| Team Member | Aditya Sangwan | — |
+| Team Member | Aditya Sangwan | S26CSEU1106 |
 
 ## Project Objective
 
